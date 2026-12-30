@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": null,
+  "recordSchema": {
+    "id": "string",
+    "role": "string",
+    "organization": "string",
+    "location": "string | null",
+    "category": "research | employment | appointment | service",
+    "startDate": "string | null",
+    "endDate": "string | null",
+    "description": "string",
+    "highlights": ["string"]
+  },
+  "experience": []
+}
