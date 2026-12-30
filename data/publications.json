@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": null,
+  "recordSchema": {
+    "id": "string",
+    "title": "string",
+    "authors": ["string"],
+    "year": "number",
+    "venue": "string",
+    "type": "journal | conference | preprint | workshop | thesis",
+    "topics": ["string"],
+    "featured": "boolean",
+    "abstract": "string",
+    "doi": "string | null",
+    "paperUrl": "string | null",
+    "codeUrl": "string | null",
+    "bibtex": "string | null"
+  },
+  "publications": []
+}
