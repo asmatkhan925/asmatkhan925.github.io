@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": null,
+  "recordSchema": {
+    "id": "string",
+    "title": "string",
+    "description": "string",
+    "researchArea": "string",
+    "status": "active | completed | archived",
+    "featured": "boolean",
+    "repoUrl": "string | null",
+    "paperUrl": "string | null",
+    "demoUrl": "string | null",
+    "thumbnail": "string | null"
+  },
+  "projects": []
+}
