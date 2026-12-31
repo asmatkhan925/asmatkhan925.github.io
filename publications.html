@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications | Asmat Ullah — PhD Researcher</title>
+  <meta name="description" content="Academic publications of Asmat Ullah with search, year/type/topic filtering, sorting, expandable abstracts, and BibTeX citation copy support.">
+  <meta property="og:title" content="Publications | Asmat Ullah">
+  <meta property="og:description" content="Searchable publication directory with BibTeX export and abstracts.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="publications.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/academic.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AU</span>
+        <span>Asmat Ullah</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <div class="nav-collapse" data-nav-collapse>
+          <ul class="nav-menu">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="index.html#about">About</a></li>
+            <li><a class="nav-link" href="research.html">Research</a></li>
+            <li><a class="nav-link is-active" href="publications.html" aria-current="page">Publications</a></li>
+            <li><a class="nav-link" href="projects.html">Projects</a></li>
+            <li><a class="nav-link" href="teaching.html">Teaching</a></li>
+            <li><a class="nav-link" href="academic-service.html">Academic Service</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-kicker">Scholarship</span>
+        <h1>Publications</h1>
+        <p class="section-subtitle">Search, filter, and inspect verified peer-reviewed papers, preprints, abstracts, source repositories, and BibTeX citations powered by <code>data/publications.json</code>.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="pub-directory-heading" data-publications-app>
+      <div class="container">
+        <h2 id="pub-directory-heading" class="sr-only">Publication Directory Controls</h2>
+
+        <form class="pub-controls" role="search" onsubmit="return false;">
+          <div class="control-group">
+            <label class="control-label" for="pub-search">Search publications</label>
+            <input id="pub-search" class="input" type="search" placeholder="Title, author, venue, DOI, or keyword..." data-pub-search>
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="pub-year">Year</label>
+            <select id="pub-year" class="select" data-pub-year>
+              <option value="all">All years</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="pub-type">Type</label>
+            <select id="pub-type" class="select" data-pub-type>
+              <option value="all">All types</option>
+              <option value="journal">Journal</option>
+              <option value="conference">Conference</option>
+              <option value="workshop">Workshop</option>
+              <option value="preprint">Preprint</option>
+              <option value="thesis">Thesis</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="pub-topic">Topic</label>
+            <select id="pub-topic" class="select" data-pub-topic>
+              <option value="all">All topics</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="pub-sort">Sort by</label>
+            <select id="pub-sort" class="select" data-pub-sort>
+              <option value="year-desc">Newest first</option>
+              <option value="year-asc">Oldest first</option>
+              <option value="title-asc">Title (A–Z)</option>
+              <option value="title-desc">Title (Z–A)</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="pub-toolbar">
+          <span data-pub-count aria-live="polite">0 verified publications listed</span>
+          <button type="button" class="btn btn-ghost" data-pub-reset>Reset filters</button>
+        </div>
+
+        <div data-pub-list>
+          <div class="empty-state">
+            <div class="empty-state-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3>Publication List in Preparation</h3>
+            <p>No verified publications have been added yet. Once verified records are populated in <code>data/publications.json</code>, search, filtering, expandable abstracts, and one-click BibTeX copying will activate automatically.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">AU</span>
+            <span>Asmat Ullah</span>
+          </a>
+          <p style="margin-top:0.75rem;">PhD Researcher &middot; School of Computer Science, Beihang University, Beijing, China.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="academic-service.html">Academic Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Verified Profiles</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/asmatkhan925" target="_blank" rel="noopener noreferrer">GitHub (@asmatkhan925)</a></li>
+            <li><a href="contact.html">Contact &amp; Verification Status</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Asmat Ullah. All rights reserved.</span>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="icon-btn back-to-top" data-back-to-top aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script defer src="assets/js/academic.js"></script>
+  <script defer src="assets/js/publications.js"></script>
+</body>
+</html>
