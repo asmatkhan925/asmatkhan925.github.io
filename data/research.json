@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "overview": "Research focused on robust, efficient, and multimodal speech and language intelligence, with particular attention to low-resource scenarios.",
+  "interests": [
+    {
+      "id": "asr",
+      "title": "Automatic Speech Recognition",
+      "shortTitle": "ASR",
+      "icon": "waveform",
+      "summary": "Designing end-to-end neural acoustic and sequence modeling frameworks for accurate speech transcription under diverse acoustic conditions."
+    },
+    {
+      "id": "avsr",
+      "title": "Audio-Visual Speech Recognition",
+      "shortTitle": "AVSR",
+      "icon": "eye-wave",
+      "summary": "Integrating visual lip and facial cues with acoustic signals to maintain reliable speech understanding in noisy and challenging environments."
+    },
+    {
+      "id": "multimodal-ai",
+      "title": "Multimodal Artificial Intelligence",
+      "shortTitle": "Multimodal AI",
+      "icon": "layers",
+      "summary": "Investigating cross-modal alignment, fusion architectures, and adaptive query strategies across speech, visual, and textual modalities."
+    },
+    {
+      "id": "llms",
+      "title": "Large Language Models",
+      "shortTitle": "LLMs",
+      "icon": "cpu",
+      "summary": "Adapting large language models for multimodal speech understanding, contextual reasoning, and resource-aware inference."
+    },
+    {
+      "id": "low-resource",
+      "title": "Low-Resource Speech Processing",
+      "shortTitle": "Low-Resource Speech",
+      "icon": "globe",
+      "summary": "Advancing self-supervised learning, transfer learning, and data-efficient methods for underrepresented and low-resource languages."
+    },
+    {
+      "id": "representation-learning",
+      "title": "Deep Learning and Representation Learning",
+      "shortTitle": "Deep Learning",
+      "icon": "network",
+      "summary": "Studying foundational neural representations, robustness, and efficiency for scalable speech and multimodal machine learning systems."
+    }
+  ],
+  "ongoingDirections": [],
+  "technicalDiagrams": []
+}

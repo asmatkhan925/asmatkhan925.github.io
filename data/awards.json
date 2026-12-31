@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": null,
+  "recordSchema": {
+    "id": "string",
+    "title": "string",
+    "issuer": "string",
+    "year": "number | null",
+    "category": "scholarship | honor | fellowship | recognition",
+    "description": "string | null"
+  },
+  "awards": []
+}

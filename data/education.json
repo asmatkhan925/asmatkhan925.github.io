@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": null,
+  "recordSchema": {
+    "id": "string",
+    "degree": "string",
+    "field": "string",
+    "institution": "string",
+    "department": "string | null",
+    "location": "string | null",
+    "startDate": "string | null",
+    "endDate": "string | null",
+    "status": "in-progress | completed",
+    "highlights": ["string"]
+  },
+  "education": []
+}

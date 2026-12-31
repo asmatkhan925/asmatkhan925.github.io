@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "publications": null,
+  "citations": null,
+  "hIndex": null,
+  "i10Index": null,
+  "lastUpdated": null,
+  "source": null,
+  "supportedSources": [
+    "OpenAlex",
+    "Crossref",
+    "ORCID",
+    "Semantic Scholar",
+    "Manually verified Google Scholar statistics"
+  ],
+  "citationsByYear": []
+}

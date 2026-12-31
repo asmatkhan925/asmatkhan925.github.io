@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Subtle Academic Motion & Reduced-Motion Accessibility
+   ========================================================================== */
+
+a,
+.btn,
+.icon-btn,
+.nav-link,
+.profile-chip,
+.card {
+  transition:
+    color 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.22s ease,
+    transform 0.22s ease;
+}
+
+.research-card:hover,
+.project-card:hover,
+.metric-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.btn:active,
+.icon-btn:active {
+  transform: translateY(1px);
+}
+
+.back-to-top {
+  transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+}
+
+.fade-section {
+  opacity: 1;
+  transform: none;
+}
+
+.js .fade-section {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.js .fade-section.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.pub-panel[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js .fade-section {
+    opacity: 1;
+    transform: none;
+  }
+
+  .research-card:hover,
+  .project-card:hover,
+  .metric-card:hover {
+    transform: none;
+  }
+}

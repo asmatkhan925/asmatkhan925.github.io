@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "status": "draft-pending-verification",
+  "name": "Asmat Ullah",
+  "academicTitle": "PhD Researcher",
+  "institution": "Beihang University",
+  "department": "School of Computer Science",
+  "location": "Beijing, China",
+  "photo": "assets/img/asmat_pp.JPG",
+  "photoAlt": "Portrait photograph of Asmat Ullah, PhD Researcher at Beihang University",
+  "biography": [
+    "My research focuses on artificial intelligence, automatic speech recognition, audio-visual speech recognition, multimodal learning, and large language models. I am particularly interested in developing robust and efficient intelligent systems for speech understanding and low-resource scenarios."
+  ],
+  "links": {
+    "github": "https://github.com/asmatkhan925",
+    "googleScholar": null,
+    "orcid": null,
+    "linkedin": null,
+    "researchGate": null,
+    "email": null,
+    "cv": null
+  },
+  "futureSyncSources": {
+    "openAlexAuthorId": null,
+    "orcidId": null,
+    "semanticScholarAuthorId": null,
+    "crossrefQueryName": null
+  }
+}

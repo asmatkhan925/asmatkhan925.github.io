@@ -1,160 +1,401 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" class="no-js">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Asmat_Khan</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
- 
-
-
-  <!-- =======================================================
-  * Template Name: DevFolio
-  * Updated: Jul 27 2023 with Bootstrap v5.3.1
-  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asmat Ullah — PhD Researcher in AI &amp; Speech Processing</title>
+  <meta name="description" content="Academic website of Asmat Ullah, PhD Researcher at Beihang University focusing on Automatic Speech Recognition, Audio-Visual Speech Recognition, Multimodal AI, and Large Language Models.">
+  <meta name="author" content="Asmat Ullah">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Asmat Ullah — PhD Researcher in AI &amp; Speech Processing">
+  <meta property="og:description" content="Research in Automatic Speech Recognition, Audio-Visual Speech Recognition, Multimodal Artificial Intelligence, and Large Language Models.">
+  <meta property="og:image" content="assets/img/asmat_pp.JPG">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/academic.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Asmat Ullah",
+    "jobTitle": "PhD Researcher",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Beihang University",
+      "department": "School of Computer Science"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Beijing",
+      "addressCountry": "China"
+    },
+    "sameAs": [
+      "https://github.com/asmatkhan925"
+    ]
+  }
+  </script>
 </head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AU</span>
+        <span>Asmat Ullah</span>
+      </a>
 
-  <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top">
-    <div id="menu">
+      <nav class="nav-collapse" id="primary-nav" data-nav-collapse aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="research.html">Research</a></li>
+          <li><a class="nav-link" href="publications.html">Publications</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="teaching.html">Teaching</a></li>
+          <li><a class="nav-link" href="academic-service.html">Academic Service</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
 
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
-  
-  <!-- End Header -->
 
-  <!-- ======= Hero Section ======= -->
-    
-    <div id="hero" class="hero route bg-image" style="background-image: url(assets/img/asmat-bg.jpg)">  
-      <div class="overlay-itro"></div>
-      <div class="hero-content display-table">
-       
-        <div class="table-cell">
-          <div class="container">
-            <h1 class="hero-title mb-4">I am Asmat Khan</h1>
-            <p class="hero-subtitle"><span class="typed" data-typed-items="Researcher, Developer, Freelancer, PhD Student"></span></p>
-            <!-- <p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">Learn More</a></p> -->
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="assets/img/asmat_pp.JPG" alt="Portrait photograph of Asmat Ullah, PhD Researcher at Beihang University" width="240" height="240">
+        </div>
+
+        <div>
+          <span class="hero-badge">PhD Researcher · Artificial Intelligence</span>
+          <h1 id="hero-heading">Asmat Ullah</h1>
+          <p class="hero-affiliation">School of Computer Science, Beihang University</p>
+          <div class="hero-meta">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Beijing, China
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Speech, Multimodal AI &amp; LLMs
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="research.html">Explore Research</a>
+            <button type="button" class="btn btn-secondary" disabled aria-disabled="true" title="CV PDF will be linked once uploaded to assets/documents/">Download CV (Pending)</button>
+            <a class="btn btn-secondary" href="publications.html">View Publications</a>
+          </div>
+
+          <div class="profile-links" aria-label="Academic profiles">
+            <a class="profile-chip" href="https://github.com/asmatkhan925" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+            <span class="profile-chip is-unavailable" aria-disabled="true" title="Google Scholar link pending verification">Google Scholar (Pending)</span>
+            <span class="profile-chip is-unavailable" aria-disabled="true" title="ORCID identifier pending verification">ORCID (Pending)</span>
+            <span class="profile-chip is-unavailable" aria-disabled="true" title="LinkedIn profile pending verification">LinkedIn (Pending)</span>
+            <span class="profile-chip is-unavailable" aria-disabled="true" title="ResearchGate profile pending verification">ResearchGate (Pending)</span>
+            <span class="profile-chip is-unavailable" aria-disabled="true" title="Academic email pending verification">Academic Email (Pending)</span>
           </div>
         </div>
       </div>
-    </div>
-    
-  <!-- End Hero Section -->
+    </section>
 
-  <main id="main">
+    <section id="about" class="section fade-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Biography</span>
+            <h2 id="about-heading">About Me</h2>
+          </div>
+        </div>
+        <div class="card bio-card">
+          <p>My research focuses on artificial intelligence, automatic speech recognition, audio-visual speech recognition, multimodal learning, and large language models. I am particularly interested in developing robust and efficient intelligent systems for speech understanding and low-resource scenarios.</p>
+          <p class="provisional-note">Profile identity and biography are currently in provisional draft form pending final academic verification and expanded details.</p>
+        </div>
+      </div>
+    </section>
 
-    <!-- ======= About Section ======= -->
-      <div id="about-section"></div>
-    <!-- End About Section -->
+    <section id="impact" class="section section-alt fade-section" aria-labelledby="impact-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Metrics</span>
+            <h2 id="impact-heading">Research Impact</h2>
+            <p class="section-subtitle">Structured academic indicators loaded from <code>data/metrics.json</code>. Unavailable values display a dash until verified records are added.</p>
+          </div>
+          <span class="metric-note" data-metrics-meta>Awaiting verified metrics</span>
+        </div>
 
-    <!-- ======= Services Section ======= -->
-    <div id="services"> </div>
-    <!-- End Counter Section -->
+        <div class="grid-4">
+          <article class="card metric-card">
+            <span class="metric-label">Publications</span>
+            <span class="metric-value" data-metric="publications">—</span>
+            <span class="metric-note">Verified scholarly outputs</span>
+          </article>
+          <article class="card metric-card">
+            <span class="metric-label">Citations</span>
+            <span class="metric-value" data-metric="citations">—</span>
+            <span class="metric-note">Cumulative citation count</span>
+          </article>
+          <article class="card metric-card">
+            <span class="metric-label">h-index</span>
+            <span class="metric-value" data-metric="hIndex">—</span>
+            <span class="metric-note">Research impact index</span>
+          </article>
+          <article class="card metric-card">
+            <span class="metric-label">i10-index</span>
+            <span class="metric-value" data-metric="i10Index">—</span>
+            <span class="metric-note">Papers with 10+ citations</span>
+          </article>
+        </div>
 
-    <!-- ======= Portfolio Section ======= -->
-    <div id="portfolio"></div>
-    <!-- End Portfolio Section -->
-
-    <!-- ======= Testimonials Section ======= -->
-    <div id="testemonials"></div>
-    <!-- End Testimonials Section -->
-
-    <!-- ======= Blog Section ======= -->
-    <div id="blog"> </div>
-    <!-- End Blog Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <div id="contact">  </div>
-    <!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="copyright-box">
-            <p class="copyright">&copy; Copyright <strong>DevFolio</strong>. All Rights Reserved</p>
-            <div class="credits">
-              <!--
-              All the links in the footer should remain intact.
-              You can delete the links only if you purchased the pro version.
-              Licensing information: https://bootstrapmade.com/license/
-              Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=DevFolio
-            -->
-              Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        <div class="chart-panel" aria-labelledby="citation-chart-heading">
+          <h3 id="citation-chart-heading">Citation Growth Trajectory</h3>
+          <div class="chart-canvas-wrap" data-citation-chart>
+            <div>
+              <p><strong>Interactive citation chart ready for verified annual data.</strong></p>
+              <p>Structured to support OpenAlex, Crossref, ORCID, Semantic Scholar, and manually verified Google Scholar statistics in the next phase.</p>
             </div>
           </div>
         </div>
       </div>
+    </section>
+
+    <section id="research" class="section fade-section" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Core Focus</span>
+            <h2 id="research-heading">Research Interests</h2>
+            <p class="section-subtitle">Key technical areas spanning speech recognition, multimodal fusion, and large-scale language models.</p>
+          </div>
+          <a class="btn btn-secondary" href="research.html">Full Research Overview</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card research-card">
+            <div class="research-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+            </div>
+            <h3>Automatic Speech Recognition</h3>
+            <p>End-to-end neural acoustic and sequence modeling frameworks for accurate speech transcription across varied acoustic environments.</p>
+            <a class="research-card-link" href="research.html#asr">Explore theme &rarr;</a>
+          </article>
+
+          <article class="card research-card">
+            <div class="research-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Audio-Visual Speech Recognition</h3>
+            <p>Combining visual speech cues with acoustic representations to build noise-robust recognition under challenging real-world conditions.</p>
+            <a class="research-card-link" href="research.html#avsr">Explore theme &rarr;</a>
+          </article>
+
+          <article class="card research-card">
+            <div class="research-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3>Multimodal Artificial Intelligence</h3>
+            <p>Cross-modal alignment, adaptive fusion, and efficient representation bridging across audio, visual, and textual inputs.</p>
+            <a class="research-card-link" href="research.html#multimodal-ai">Explore theme &rarr;</a>
+          </article>
+
+          <article class="card research-card">
+            <div class="research-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+            </div>
+            <h3>Large Language Models</h3>
+            <p>Adapting large language models for multimodal speech comprehension, contextual decoding, and compute-conscious inference.</p>
+            <a class="research-card-link" href="research.html#llms">Explore theme &rarr;</a>
+          </article>
+
+          <article class="card research-card">
+            <div class="research-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Low-Resource Speech Processing</h3>
+            <p>Self-supervised pretraining, transfer learning, and data-efficient speech modeling for underrepresented languages.</p>
+            <a class="research-card-link" href="research.html#low-resource">Explore theme &rarr;</a>
+          </article>
+
+          <article class="card research-card">
+            <div class="research-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </div>
+            <h3>Deep Learning &amp; Representation Learning</h3>
+            <p>Foundational neural architectures, representation bottlenecks, and generalization mechanisms for scalable AI systems.</p>
+            <a class="research-card-link" href="research.html#representation-learning">Explore theme &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="section section-alt fade-section" aria-labelledby="publications-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Scholarly Work</span>
+            <h2 id="publications-heading">Selected Publications</h2>
+            <p class="section-subtitle">Supports expandable abstracts, DOI links, source code repositories, and one-click BibTeX citations.</p>
+          </div>
+          <a class="btn btn-secondary" href="publications.html">All Publications</a>
+        </div>
+
+        <div data-selected-publications>
+          <div class="empty-state">
+            <div class="empty-state-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3>Publication List in Preparation</h3>
+            <p>Verified journal articles, conference proceedings, and preprints will appear here once added to <code>data/publications.json</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section fade-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Engineering &amp; Systems</span>
+            <h2 id="projects-heading">Featured Research Projects</h2>
+            <p class="section-subtitle">Open-source research codebases, benchmarks, and reproducible experimental systems.</p>
+          </div>
+          <a class="btn btn-secondary" href="projects.html">All Projects</a>
+        </div>
+
+        <div class="grid-3" data-featured-projects>
+          <div class="empty-state" style="grid-column: 1 / -1;">
+            <div class="empty-state-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Research Projects Coming Soon</h3>
+            <p>Verified research projects with repository links, papers, and demonstrations will be populated via <code>data/projects.json</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section section-alt fade-section" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Background</span>
+            <h2 id="journey-heading">Academic Journey</h2>
+            <p class="section-subtitle">Education, research appointments, and academic experience powered by <code>data/education.json</code> and <code>data/experience.json</code>.</p>
+          </div>
+        </div>
+
+        <div data-academic-journey>
+          <div class="empty-state">
+            <h3>Academic Timeline Ready</h3>
+            <p>Verified education history, research positions, and academic appointments will be rendered as a vertical timeline once added to <code>data/education.json</code> and <code>data/experience.json</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section fade-section" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Updates</span>
+            <h2 id="news-heading">News &amp; Announcements</h2>
+            <p class="section-subtitle">Publication milestones, conference presentations, scholarships, and academic events.</p>
+          </div>
+        </div>
+
+        <div data-news-list>
+          <div class="empty-state">
+            <h3>No Announcements Published Yet</h3>
+            <p>Research updates and academic announcements will appear here once added to <code>data/news.json</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="awards" class="section section-alt fade-section" aria-labelledby="awards-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Recognition</span>
+            <h2 id="awards-heading">Awards &amp; Honors</h2>
+            <p class="section-subtitle">Scholarships, academic honors, fellowships, and professional recognitions.</p>
+          </div>
+        </div>
+
+        <div data-awards-list>
+          <div class="empty-state">
+            <h3>Honors &amp; Awards in Preparation</h3>
+            <p>Verified scholarships and academic honors will be listed here once added to <code>data/awards.json</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">AU</span>
+            <span>Asmat Ullah</span>
+          </a>
+          <p style="margin-top: 0.75rem;">PhD Researcher · School of Computer Science, Beihang University, Beijing, China.</p>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="academic-service.html">Academic Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Verified Profiles</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/asmatkhan925" target="_blank" rel="noopener noreferrer">GitHub (@asmatkhan925)</a></li>
+            <li><a href="contact.html">Contact &amp; Verification Status</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Asmat Ullah. All rights reserved.</span>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
     </div>
   </footer>
-  <!-- End  Footer -->
 
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <button type="button" class="icon-btn back-to-top" data-back-to-top aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
- 
-  <script src="assets/js/jquery.js">  </script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-  <script> 
-    $(function(){
-      $("#menu").load("menu.html"); 
-    });
-    
-    $(function(){
-      $("#about-section").load("about_section.html"); 
-    });
-    $(function(){
-      $("#services").load("services.html"); 
-    });
-    $(function(){
-      $("#portfolio").load("portfolio.html"); 
-    });
-    $(function(){
-      $("#testemonials").load("testemonials.html"); 
-    });
-    $(function(){
-      $("#blog").load("blog.html"); 
-    });
-    $(function(){
-      $("#contact").load("contact.html"); 
-    });
-
-  </script>
-
+  <script defer src="assets/js/academic.js"></script>
+  <script defer src="assets/js/publications.js"></script>
+  <script defer src="assets/js/research-dashboard.js"></script>
 </body>
-
 </html>

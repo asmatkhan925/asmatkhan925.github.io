@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": null,
+  "recordSchema": {
+    "id": "string",
+    "date": "YYYY-MM-DD",
+    "category": "publication | presentation | scholarship | event | update",
+    "title": "string",
+    "summary": "string",
+    "url": "string | null"
+  },
+  "news": []
+}
